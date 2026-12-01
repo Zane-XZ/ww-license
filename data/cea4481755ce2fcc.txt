@@ -1,5 +1,5 @@
 {
   "fingerprint": "2c8d75afdf6c4fdcb1769a246a007086",
   "signature": "xvLBEFkTRrJyz6Q3V+NfB6jI7HAI6mZNx3DlMQqnNYZBrdOguz8K6a6Fb9jTLBIExmmyOpJy9+GPb3+GkhnUDg==",
-  "issuedAt": "2026-12-01T23:20:57.900+08:00"
+  "issuedAt": "2026-12-01T23:21:41.197+08:00"
 }
